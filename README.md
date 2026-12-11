@@ -1,1 +1,1 @@
-# kkk373993-afk-foxy-proxy-tg-releases
+foxy-proxy-tg-releases
